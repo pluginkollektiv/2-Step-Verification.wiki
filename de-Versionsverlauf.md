@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki/en-Changelog), [de](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Versionsverlauf)
+
 ### 0.0.2 / 15.06.2014
 * Patch: Ablauf des Sicherheitscodes auf der Abfrageseite (<del>[Issue #6](https://github.com/pluginkollektiv/2-Step-Verification/issues/6)</del>)
 
