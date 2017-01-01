@@ -8,3 +8,9 @@
 
 ### 0.0.1 / 14.06.2014
 * Initial-Version
+
+***
+
+# Sprungmarken
+* [Versionsverlauf](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Versionsverlauf)
+* [Häufige Fragen](https://github.com/sergejmueller/2-Step-Verification/wiki/Häufige-Fragen)
