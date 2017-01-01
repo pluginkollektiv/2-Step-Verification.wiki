@@ -1,6 +1,6 @@
 Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki), [de](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Home)
 
-Wiki für das WordPress-Plugin "2-Step-Verification"
+Wiki für das WordPress-Plugin _2-Step-Verification_
 
 ***
 
