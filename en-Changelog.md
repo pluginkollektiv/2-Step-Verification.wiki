@@ -1,3 +1,5 @@
+Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki/en-Changelog), [de](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Versionsverlauf)
+
 ### 0.0.2 / 15.06.2014
 * Patch: expiration of the security code on the query side (<del>[Issue #6](https://github.com/pluginkollektiv/2-Step-Verification/issues/6)</del>)
 
