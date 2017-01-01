@@ -10,3 +10,9 @@ Auf WordPress.org ist das (fast) alles möglich, aber nicht ohne Umwege. GitHub 
 Absolut! Denn der _.htaccess_-Schutz erfolgt direkt auf der Serverebene. Das Problem liegt an der Zumutbarkeit der Methode: Bei WordPress-Instanzen mit zahlreichen (wechselnden) Nutzern sind die Zugangsdaten-Verwaltung und Benutzer-Kommunikation sehr anstrengend bzw. nicht wirtschaftlich.
 
 Zusammengefasst: Kommt die Inbetriebnahme eines Zugriffsschutzes via _.htaccess_ in Frage, sehr gern. Andernfalls ist der Einsatz einer 2-Faktor-Verifizierung (muss nicht via E-Mail sein) sehr empfehlenswert.
+
+***
+
+# Sprungmarken
+* [Versionsverlauf](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Versionsverlauf)
+* [Häufige Fragen](https://github.com/sergejmueller/2-Step-Verification/wiki/Häufige-Fragen)
