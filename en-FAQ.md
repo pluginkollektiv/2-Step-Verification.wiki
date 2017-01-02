@@ -9,9 +9,9 @@ On WordPress.org (almost) everything is possible but not without detours. GitHub
 
 ### Would not access protection be a better choice?
 
-Absolut! Denn der _.htaccess_-Schutz erfolgt direkt auf der Serverebene. Das Problem liegt an der Zumutbarkeit der Methode: Bei WordPress-Instanzen mit zahlreichen (wechselnden) Nutzern sind die Zugangsdaten-Verwaltung und Benutzer-Kommunikation sehr anstrengend bzw. nicht wirtschaftlich.
+Absolute! The _.htaccess_ protection is directly on the server level. The problem lies in the reasonableness of the method: With WordPress instances with numerous (changing) users, the login details administration and user communication are very demanding or not economical.
 
-Zusammengefasst: Kommt die Inbetriebnahme eines Zugriffsschutzes via _.htaccess_ in Frage, sehr gern. Andernfalls ist der Einsatz einer 2-Faktor-Verifizierung (muss nicht via E-Mail sein) sehr empfehlenswert.
+In summary: The commissioning of an access protection via _.htaccess_ in question - very gladly. Otherwise the use of a 2-factor verification (does not have to be via e-mail) is highly recommended.
 
 ***
 
