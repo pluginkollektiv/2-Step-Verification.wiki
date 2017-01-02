@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki/en-FAQ), [de](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-H%C3%A4ufige-Fragen)
+Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
 
 ### Kein Hosting auf WordPress.org?
 
