@@ -2,9 +2,9 @@ Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki/en-FA
 
 ### No hosting on WordPress.org?
 
-Es wird oft die Frage gestellt, warum das Plugin ausschließlich über GitHub und nicht über w.org "vertrieben" wird. Die Frage ist berechtigt. Der Grund liegt an der Bequemlichkeit (für mich als Entwickler): Bei GitHub können Releases, Issues, Pull Requests und Verknüpfungen bequem und schnell erstellt werden. Auch die Kommunikation mit Nutzern erfolgt über GitHub.
+It is often asked why the plugin is "distributed" exclusively via GitHub and not via WordPress.org. The question is legitimate. The reason is the convenience (for me as a developer): With GitHub releases, issues, pull requests and shortcuts can be created quickly and easily. Communication with users is also done via GitHub
 
-Auf WordPress.org ist das (fast) alles möglich, aber nicht ohne Umwege. GitHub ist einfach sympathischer. Beim Erreichen einer bestimmten Reife wird das Plugin auf w.org emigriert.
+On WordPress.org (almost) everything is possible but not without detours. GitHub is just more appealing. When a certain maturity is reached the plugin will be emigrated to WordPress.org.
 
 
 ### Would not access protection be a better choice?
