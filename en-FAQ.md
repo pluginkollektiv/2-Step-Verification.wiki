@@ -16,5 +16,5 @@ In summary: The commissioning of an access protection via _.htaccess_ in questio
 ***
 
 # Jumping marks
-* [Changelog](https://github.com/sergejmueller/2-Step-Verification/wiki/en-Changelog)
-* [FAQ](https://github.com/sergejmueller/2-Step-Verification/wiki/en-FAQ)
+* [[Changelog|en Changelog]]
+* [[FAQ|en FAQ]]
