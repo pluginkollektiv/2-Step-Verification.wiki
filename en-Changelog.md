@@ -14,5 +14,5 @@ Language: [en](https://github.com/pluginkollektiv/2-Step-Verification/wiki/en-Ch
 ***
 
 # Jumping marks
-* [Changelog](https://github.com/sergejmueller/2-Step-Verification/wiki/en-Changelog)
-* [FAQ](https://github.com/sergejmueller/2-Step-Verification/wiki/en-FAQ)
+* [[Changelog|en Changelog]]
+* [[FAQ|en FAQ]]
