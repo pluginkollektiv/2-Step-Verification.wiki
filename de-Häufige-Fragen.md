@@ -16,5 +16,5 @@ Zusammengefasst: Kommt die Inbetriebnahme eines Zugriffsschutzes via _.htaccess_
 ***
 
 # Sprungmarken
-* [Versionsverlauf](https://github.com/pluginkollektiv/2-Step-Verification/wiki/de-Versionsverlauf)
-* [Häufige Fragen](https://github.com/sergejmueller/2-Step-Verification/wiki/Häufige-Fragen)
+* [[Versionsverlauf|de Versionsverlauf]]
+* [[Häufige Fragen|de Häufige Fragen]]
