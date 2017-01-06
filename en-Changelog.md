@@ -14,5 +14,5 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 ***
 
 # Jumping marks
-* [[Changelog|en Changelog]]
 * [[FAQ|en FAQ]]
+* [[Changelog|en Changelog]]
