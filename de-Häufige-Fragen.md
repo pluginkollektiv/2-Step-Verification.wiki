@@ -16,5 +16,5 @@ Zusammengefasst: Kommt die Inbetriebnahme eines Zugriffsschutzes via _.htaccess_
 ***
 
 # Sprungmarken
-* [[Versionsverlauf|de Versionsverlauf]]
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Versionsverlauf|de Versionsverlauf]]
