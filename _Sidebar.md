@@ -2,10 +2,10 @@
 
 # [[Deutsch (German)|de Home]]
 
-* [[Versionsverlauf|de Versionsverlauf]]
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Versionsverlauf|de Versionsverlauf]]
 
 # [[English (Englisch)|Home]]
 
-* [[Changelog|en Changelog]]
 * [[FAQ|en FAQ]]
+* [[Changelog|en Changelog]]
