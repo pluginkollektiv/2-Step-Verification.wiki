@@ -9,4 +9,5 @@
 # [[English (Englisch)|Home]]
 
 * [[FAQ|en FAQ]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
