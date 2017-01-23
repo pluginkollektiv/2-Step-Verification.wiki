@@ -15,4 +15,5 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
 # Sprungmarken
 * [[Häufige Fragen|de Häufige Fragen]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
