@@ -15,4 +15,5 @@ Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
 # Jumping marks
 * [[FAQ|en FAQ]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
