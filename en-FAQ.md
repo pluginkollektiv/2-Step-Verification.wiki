@@ -17,4 +17,5 @@ In summary: The commissioning of an access protection via _.htaccess_ in questio
 
 # Jumping marks
 * [[FAQ|en FAQ]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
